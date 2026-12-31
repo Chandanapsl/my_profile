@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
   <meta charset="utf-8">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="referrer" content="no-referrer">
   <title>SriLakshmiChandana Pydimarri | Java Full Stack Software Engineer</title>
@@ -13,17 +13,33 @@
   <meta property="og:description" content="Enterprise web application experience at Tata Consultancy Services. Java, Spring Boot, REST APIs and SQL. Based in Columbus, Ohio.">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="styles.css">
+  <script src="search.js" defer></script>
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
   <header class="hero" id="top">
-    <nav class="wrap nav" aria-label="Main">
+    <div class="wrap bar">
+    <nav class="nav" aria-label="Main">
       <a href="#experience">Experience</a>
       <a href="#skills">Skills</a>
       <a href="#projects">Projects</a>
       <a href="#education">Education</a>
       <a href="#contact">Contact</a>
     </nav>
+    <form class="search" id="search" role="search" novalidate hidden>
+      <label class="sr-only" for="search-input">Search this page</label>
+      <input id="search-input" type="search" maxlength="80" placeholder="Search this page" autocomplete="off" aria-describedby="search-error">
+      <button type="submit">Search</button>
+      <p id="search-error" class="search-error" role="alert"></p>
+    </form>
+    </div>
+    <section class="wrap results" id="results" aria-label="Search results" hidden>
+      <div class="results-head">
+        <p id="results-status" role="status"></p>
+        <button type="button" id="results-clear">Clear search</button>
+      </div>
+      <ul id="results-list"></ul>
+    </section>
     <div class="wrap intro">
       <div>
         <h1>SriLakshmiChandana <span>Pydimarri</span></h1>
@@ -141,7 +157,7 @@
       <h2>Hiring for a Java or full stack role?</h2>
       <p>I would be glad to hear about it. Email is the best way to reach me.</p>
       <p><a class="button" href="mailto:chandu.psl@gmail.com">chandu.psl@gmail.com</a></p>
-      <p class="end">SriLakshmiChandana Pydimarri, Columbus, Ohio <a href="#top">Back to top</a></p>
+      <p class="end"><span>SriLakshmiChandana Pydimarri, Columbus, Ohio</span> <a href="#top">Back to top</a></p>
     </div>
   </footer>
 </body>
